@@ -1,31 +1,34 @@
-# Photo-cull-RE
+# PhotoCullRE
 
-**桌面摄影工作流概念原型** · macOS / Windows · **GPT-6.3 Astra 主导**
+**低功耗桌面摄影工作流 · BC.12 Pilot 01**
 
-一组人像连拍里，最清晰的一张可能恰好闭了眼。Photo-cull-RE 把连拍分组、局部清晰度和人工选择放在同一条工作流程里。摄影师可以从候选照片中做决定，接着调色和导出，始终保留原片。
+[PhotoCull 总路线图](https://github.com/Hastin-moe/PhotoCull-Roadmap)将 PhotoCullRE 定位为面向整机 ≤ 140 W 笔记本的 macOS / Windows 产品，无独显为设计目标。功耗和 Windows 真机验证尚未完成。
 
-> **公开展示范围**
->
-> 本仓库仅展示概念设计、系统架构与技术验证结果。软件源码暂未开源，未授予开源许可。这里不提供应用程序、安装包、模型、插件、样片或其他可运行文件。
+同一次连拍中，最清晰的一帧可能恰好闭眼。RE 把技术分、连拍代表和摄影师的决定分开记录，让你能放大核对眼睛、比较表情、保留人工改星，再把确认过的结果带入 Capture One。
 
-## 从一组连拍到一张成片
+[试用指南](docs/TESTING.md) · [技术路线](docs/ROADMAP.md) · [修正记录](CHANGELOG.md) · [版本与附件](https://github.com/Hastin-moe/PhotoCullRE/releases)
 
-| 阶段 | 摄影师看到什么 | 桌面原型做什么 |
+## 当前可验证的流程
+
+| 步骤 | 试用内容 | 边界 |
 | --- | --- | --- |
-| 导入 | 同一张照片的 RAW 与 JPEG 成对显示 | 识别配对关系，将报告与原片分开保存 |
-| 审片 | 按连拍组查看候选，放大核对眼睛和表情 | 提供本地技术评分和代表帧建议，保留人工改分 |
-| 接力 | 复核移动端已经挑过的照片 | 用本地素材核对人工决定，生成一份独立报告 |
-| 编辑 | 拖动曝光、按住查看原图、切换照片 | 及时更新预览，隔离每张照片的参数和保存请求 |
-| 导出 | 选择 JPEG 或 16 位 TIFF | 从原片重新渲染，检查来源，单独写出成品 |
+| 导入 | 用照片副本建立索引，核对同名 RAW 与 JPEG 配对 | 不把报告或成品写回相机卡 |
+| 筛选 | 按连拍组比较候选，检查对焦、曝光和神态 | 技术分用于排序，手动调整单独记录 |
+| 复核 | 改星后重开报告，核对当前照片和评分 | 缺少有效预览时需人工复核 |
+| 接力 | 从移动端导入 Schema 2，核实素材身份 | 单向导入，生成独立报告副本 |
+| Capture One | 在 Mac 打开专用测试目录，核对 Link 显示的选区 | 首轮先只读，避免操作工作图库 |
 
-## 设计与技术资料
+首批应用面向 **macOS Apple Silicon**。Windows 仍待原生设备验证。编辑和导出已有原型，正式工作流安排在筛片与接力之后。源码未开源，仓库不授予开源许可。应用的可获取范围以 GitHub Releases 中可见的版本为准。
 
-- [概念原型与交互设计](docs/CONCEPT.md) · 用一次人像拍摄说明选片、接力、调色和失败恢复。
-- [桌面架构与数据流](docs/ARCHITECTURE.md) · 了解双平台共用的处理逻辑、平台适配和独立插件边界。
-- [技术方案与验证记录](docs/ENGINEERING.md) · 查看预览调度、RAW 缓存、大图导出实验及尚待验证的场景。
+## 阅读顺序
+
+- [摄影师的选片过程](docs/CONCEPT.md)用三帧人像解释人工判断和分组。
+- [架构与数据流](docs/ARCHITECTURE.md)说明报告、文件身份、跨端接力、取消和写回保护。
+- [验证记录](docs/ENGINEERING.md)列出千张负载、真实目录验证、历史编辑实验及其适用范围。
+- [AI 评审设计](docs/REVIEW.md)比较五组案例，说明分歧如何处理、何时需要人工核对。
+- [研发计划](docs/ROADMAP.md)区分待实测项目和拟新增功能。[补测表](docs/PENDING.csv)和[功能表](docs/FEATURES.csv)可下载跟踪。
+- [测试与反馈](docs/TESTING.md)说明安装、复现、回退及隐私要求。
 
 ## 项目沿革
 
-[Photo-cull-RE-Claude-guide](https://github.com/Hastin-moe/Photo-cull-RE-Claude-guide) 保留了 Claude 主导的早期 Pre-A 概念原型，现已封存。当前项目由 **GPT-6.3 Astra** 主导，聚焦桌面筛选、审片、编辑、导出及移动端接力。移动端和胶片冲印工具独立维护。
-
-当前处于原型验证阶段。Windows 原生环境、真实相机 RAW 和 GPU 窗口表现仍需分别验收。
+[项目发展记录](https://github.com/Hastin-moe/PhotoCull-Roadmap/blob/main/docs/zh-CN/04-chronicle-and-decisions.md)收录了系列产品的演进与架构决策。当前桌面原型由 GPT-6.3 Astra 主导。移动端、独立工作室版本及胶片冲印工具各自维护。
