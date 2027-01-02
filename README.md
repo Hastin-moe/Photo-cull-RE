@@ -1,12 +1,18 @@
 # PhotoCullRE
 
-**低功耗桌面摄影工作流 · BC.12 Pilot 01**
+**低功耗桌面摄影工作流 · BC.12 Pilot 02**
 
 [PhotoCull 总路线图](https://github.com/Hastin-moe/PhotoCull-Roadmap)将 PhotoCullRE 定位为面向整机 ≤ 140 W 笔记本的 macOS / Windows 产品，无独显为设计目标。功耗和 Windows 真机验证尚未完成。
 
 同一次连拍中，最清晰的一帧可能恰好闭眼。RE 把技术分、连拍代表和摄影师的决定分开记录，让你能放大核对眼睛、比较表情、保留人工改星，再把确认过的结果带入 Capture One。
 
 [C4 人工复评与推送流程图](docs/C4.md) · [试用指南](docs/TESTING.md) · [技术路线](docs/ROADMAP.md) · [修正记录](CHANGELOG.md) · [版本与附件](https://github.com/Hastin-moe/PhotoCullRE/releases)
+
+## macOS Pilot 02 · 部分测试
+
+从主程序打开 Capture One Link，先同步 RE 评分，勾选照片后点击 **复评与拣回**。可预览原分、调整名单或转手工。新版默认只向空白且可写的变体推送，真实目录写入和撤销仍待独立副本验证。
+
+[本轮测试说明](docs/TESTING.md) · [保留的 Pilot 01](https://github.com/Hastin-moe/PhotoCullRE/releases/tag/bc.12-pilot.1)
 
 ## 当前可验证的流程
 
