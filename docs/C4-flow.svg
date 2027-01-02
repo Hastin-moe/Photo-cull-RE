@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2190" viewBox="0 0 1440 2190" role="img" aria-labelledby="title"><title id="title">PhotoCullRE 人工复核与评分推送流程图</title><style>text{font-family:"PingFang SC","Microsoft YaHei",sans-serif}</style>
+<defs><marker id="m006958" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9Z" fill="#006958"/></marker></defs>
+<defs><marker id="m305ea5" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9Z" fill="#305ea5"/></marker></defs>
+<defs><marker id="ma64a12" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9Z" fill="#a64a12"/></marker></defs>
+<defs><marker id="m506367" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9Z" fill="#506367"/></marker></defs>
+<rect x="0" y="0" width="1440" height="2190" fill="#f6f6f0" stroke="none" stroke-width="2" rx="0"/>
+<rect x="0" y="0" width="1440" height="170" fill="#152e32" stroke="none" stroke-width="2" rx="0"/>
+<text x="55" y="47" font-size="23" fill="#8cdbc3" font-weight="650" text-anchor="start">PhotoCullRE    /    C4     +     Capture One Link</text>
+<text x="55" y="116" font-size="45" fill="white" font-weight="650" text-anchor="start">从自动筛选到人工复核与星级推送</text>
+<text x="1385" y="48" font-size="21" fill="#c2d7d3" font-weight="500" text-anchor="end">v2.2    ·    设计评审稿</text>
+<text x="1385" y="114" font-size="23" fill="white" font-weight="500" text-anchor="end">程序给分，摄影师决定是否写入</text>
+<rect x="1060" y="198" width="344" height="1460" fill="#eef3fb" stroke="none" stroke-width="2" rx="22"/>
+<text x="60" y="239" font-size="27" fill="#006958" font-weight="650" text-anchor="start">A    PhotoCullRE  ·  程序评审与推送</text>
+<text x="1232" y="239" font-size="23" fill="#305ea5" font-weight="650" text-anchor="middle">Capture One  ·  评分与接收</text>
+<rect x="65" y="274" width="255" height="110" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="192.5" y="321.0" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">01  选择照片</text>
+<text x="192.5" y="354.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">确认目标目录与变体</text>
+<path d="M320 329 H365" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<rect x="368" y="274" width="292" height="110" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="514.0" y="321.0" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">02  自动筛选</text>
+<text x="514.0" y="354.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">完成算法初筛</text>
+<path d="M660 329 H705" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<rect x="708" y="274" width="302" height="110" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="859.0" y="321.0" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">03  选择评分来源</text>
+<text x="859.0" y="354.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">本轮审核或沿用历史</text>
+<path d="M859 384 V418 H293" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round"/>
+<path d="M293 418 V446" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<path d="M781 418 V446" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<rect x="85" y="450" width="416" height="108" fill="#dcf3e8" stroke="none" stroke-width="2" rx="15"/>
+<text x="293.0" y="496.0" font-size="25" fill="#006958" font-weight="650" text-anchor="middle">04 A   AI 审核</text>
+<text x="293.0" y="529.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">生成本轮程序评分</text>
+<rect x="573" y="450" width="416" height="108" fill="#dcf3e8" stroke="none" stroke-width="2" rx="15"/>
+<text x="781.0" y="496.0" font-size="25" fill="#006958" font-weight="650" text-anchor="middle">04 B   合并上次评分</text>
+<text x="781.0" y="529.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">按照片匹配历史程序分，不导入人工分</text>
+<path d="M293 558 V588 H781 V558" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round"/>
+<path d="M537 588 V634" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<text x="561" y="619" font-size="20" fill="#006958" font-weight="600" text-anchor="start">单向进入 05  ·  本轮程序分只读</text>
+<g transform="translate(0 200)">
+<rect x="85" y="438" width="904" height="142" fill="#006958" stroke="none" stroke-width="2" rx="15"/>
+<text x="537" y="482" font-size="30" fill="white" font-weight="650" text-anchor="middle">05    人工复评与拣回</text>
+<text x="537" y="524" font-size="21" fill="white" font-weight="500" text-anchor="middle">检查入选和落选照片。可拣回漏选、移出误选，直接调整推送名单。</text>
+<text x="537" y="557" font-size="20" fill="#ceeee4" font-weight="500" text-anchor="middle">不改程序分，不重跑 AI，不重新合并历史评分。</text>
+<path d="M537 580 V609 M171 609 H899" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round"/>
+<path d="M171 609 V635" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<path d="M414 609 V635" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<path d="M657 609 V635" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<path d="M899 609 V635" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<rect x="60" y="638" width="222" height="130" fill="#ffebd9" stroke="none" stroke-width="2" rx="15"/>
+<text x="171.0" y="679.0" font-size="25" fill="#a64a12" font-weight="650" text-anchor="middle">待定</text>
+<text x="171.0" y="712.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">留在 05 处理</text>
+<text x="171.0" y="742.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">不进入推送</text>
+<rect x="303" y="638" width="222" height="130" fill="#dcf3e8" stroke="none" stroke-width="2" rx="15"/>
+<text x="414.0" y="679.0" font-size="25" fill="#006958" font-weight="650" text-anchor="middle">采用或拣回</text>
+<text x="414.0" y="712.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">使用原程序分</text>
+<text x="414.0" y="742.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">仅限可写空白项</text>
+<rect x="546" y="638" width="222" height="130" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="657.0" y="679.0" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">保留现状</text>
+<text x="657.0" y="712.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">可移出误选项</text>
+<text x="657.0" y="742.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">程序评分保留</text>
+<rect x="788" y="638" width="222" height="130" fill="#e7effd" stroke="#acc4e8" stroke-width="2" rx="15"/>
+<text x="899.0" y="679.0" font-size="25" fill="#305ea5" font-weight="650" text-anchor="middle">转手工</text>
+<text x="899.0" y="712.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">本轮不写入</text>
+<text x="899.0" y="742.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">加入临时清单</text>
+<path d="M414 768 V799 H899 V768 M657 768 V799" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round"/>
+<path d="M537 799 V835" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<rect x="285" y="839" width="504" height="100" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="537.0" y="881.0" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">复评完成，汇总推送名单</text>
+<text x="537.0" y="914.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">已采用与已拣回的照片一起进入预览</text>
+<path d="M789 889 H848" fill="none" stroke="#506367" stroke-width="3" stroke-linejoin="round" marker-end="url(#m506367)"/>
+<rect x="851" y="839" width="181" height="100" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="941.5" y="881.0" font-size="25" fill="#506367" font-weight="650" text-anchor="middle">零写入结束</text>
+<text x="941.5" y="914.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">采用 0 张</text>
+<path d="M380 939 V1005" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<text x="403" y="980" font-size="20" fill="#006958" font-weight="600" text-anchor="start">至少采用 1 张</text>
+<rect x="85" y="1008" width="590" height="101" fill="#dcf3e8" stroke="none" stroke-width="2" rx="15"/>
+<text x="380.0" y="1050.5" font-size="25" fill="#006958" font-weight="650" text-anchor="middle">06  预览并确认推送</text>
+<text x="380.0" y="1083.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">确认目录、变体、数量与星级分布</text>
+<path d="M380 1109 V1152" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<rect x="85" y="1155" width="590" height="101" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="380.0" y="1197.5" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">07  提交前整批复查</text>
+<text x="380.0" y="1230.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">核对目录、选区、标记与版本</text>
+<path d="M675 1206 H737" fill="none" stroke="#a64a12" stroke-width="3" stroke-linejoin="round" marker-end="url(#ma64a12)"/>
+<rect x="740" y="1155" width="292" height="101" fill="#ffebd9" stroke="none" stroke-width="2" rx="15"/>
+<text x="886.0" y="1197.5" font-size="25" fill="#a64a12" font-weight="650" text-anchor="middle">有变化，整批暂停</text>
+<text x="886.0" y="1230.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">零写入，现场重新确认</text>
+<path d="M380 1256 V1306" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<text x="404" y="1289" font-size="19" fill="#006958" font-weight="600" text-anchor="start">全部一致</text>
+<rect x="85" y="1309" width="590" height="121" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="380.0" y="1345.5" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">08  逐张写入程序分并核验</text>
+<text x="380.0" y="1378.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">每张写前复查，写后回读应用和目录</text>
+<text x="380.0" y="1408.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">核验通过才处理下一张</text>
+<rect x="1080" y="1309" width="304" height="121" fill="white" stroke="#305ea5" stroke-width="2" rx="15"/>
+<text x="1232.0" y="1345.5" font-size="25" fill="#305ea5" font-weight="650" text-anchor="middle">Capture One 目标目录</text>
+<text x="1232.0" y="1378.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">保存对应变体的星级</text>
+<text x="1232.0" y="1408.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">同一变体只有一个星级</text>
+<path d="M675 1340 H1075" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<text x="877" y="1325" font-size="22" fill="#006958" font-weight="650" text-anchor="middle">输出  ·  写入已确认的程序星级</text>
+<path d="M1080 1407 H680" fill="none" stroke="#506367" stroke-width="3" stroke-linejoin="round" marker-end="url(#m506367)" stroke-dasharray="8 7"/>
+<text x="877" y="1394" font-size="20" fill="#506367" font-weight="600" text-anchor="middle">回读本次写入结果</text>
+<path d="M380 1430 V1642" fill="none" stroke="#006958" stroke-width="3" stroke-linejoin="round" marker-end="url(#m006958)"/>
+<text x="404" y="1580" font-size="19" fill="#006958" font-weight="600" text-anchor="start">全部核验通过</text>
+<path d="M600 1430 V1538 H735" fill="none" stroke="#a64a12" stroke-width="3" stroke-linejoin="round" marker-end="url(#ma64a12)"/>
+<rect x="740" y="1477" width="292" height="121" fill="#ffebd9" stroke="none" stroke-width="2" rx="15"/>
+<text x="886.0" y="1513.5" font-size="25" fill="#a64a12" font-weight="650" text-anchor="middle">异常，立即暂停</text>
+<text x="886.0" y="1546.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">区分已核验、待核实、</text>
+<text x="886.0" y="1576.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">未执行，禁止自动重试</text>
+<path d="M1032 1538 H1090" fill="none" stroke="#a64a12" stroke-width="3" stroke-linejoin="round" marker-end="url(#ma64a12)"/>
+<rect x="1094" y="1477" width="297" height="121" fill="#ffebd9" stroke="none" stroke-width="2" rx="15"/>
+<text x="1242.5" y="1513.5" font-size="25" fill="#a64a12" font-weight="650" text-anchor="middle">人工核对后续范围</text>
+<text x="1242.5" y="1546.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">重读现场，不重新评分</text>
+<text x="1242.5" y="1576.5" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">只复核剩余目标</text>
+<rect x="85" y="1645" width="590" height="120" fill="#dcf3e8" stroke="none" stroke-width="2" rx="15"/>
+<text x="380.0" y="1681.0" font-size="25" fill="#006958" font-weight="650" text-anchor="middle">09  完成本批并核对选区</text>
+<text x="380.0" y="1714.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">保存执行凭据。目录不变且用户未改选时</text>
+<text x="380.0" y="1744.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">恢复原有非连续选区，否则提示确认。</text>
+<path d="M675 1705 H737" fill="none" stroke="#506367" stroke-width="3" stroke-linejoin="round" marker-end="url(#m506367)" stroke-dasharray="8 7"/>
+<rect x="740" y="1645" width="651" height="120" fill="white" stroke="#c9d6d2" stroke-width="2" rx="15"/>
+<text x="1065.5" y="1681.0" font-size="25" fill="#152e32" font-weight="650" text-anchor="middle">可选撤销  ·  预览后再次确认</text>
+<text x="1065.5" y="1714.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">只清除本批已核验、原为空白且写后未变的程序分。</text>
+<text x="1065.5" y="1744.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">遇到后续修改即暂停。撤销不删除程序评审记录。</text>
+<rect x="1080" y="74" width="304" height="110" fill="white" stroke="#c2d3ed" stroke-width="2" rx="15"/>
+<text x="1232.0" y="121.0" font-size="25" fill="#305ea5" font-weight="650" text-anchor="middle">手工评分入口</text>
+<text x="1232.0" y="154.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">在 Capture One 选择照片</text>
+<path d="M1232 184 V773" fill="none" stroke="#305ea5" stroke-width="3" stroke-linejoin="round" marker-end="url(#m305ea5)"/>
+<text x="1260" y="478" font-size="20" fill="#305ea5" font-weight="550" text-anchor="start">无需先运行</text>
+<text x="1260" y="507" font-size="20" fill="#305ea5" font-weight="550" text-anchor="start">程序评审</text>
+<path d="M1010 704 H1232" fill="none" stroke="#305ea5" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<rect x="1090" y="682" width="122" height="40" fill="#eef3fb" stroke="none" stroke-width="2" rx="15"/>
+<text x="1151" y="709" font-size="19" fill="#305ea5" font-weight="600" text-anchor="middle">仅交接照片</text>
+<rect x="1080" y="776" width="304" height="108" fill="white" stroke="#c2d3ed" stroke-width="2" rx="15"/>
+<text x="1232.0" y="822.0" font-size="25" fill="#305ea5" font-weight="650" text-anchor="middle">摄影师自行打星</text>
+<text x="1232.0" y="855.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">可改星或清零</text>
+<path d="M1232 884 V948" fill="none" stroke="#305ea5" stroke-width="3" stroke-linejoin="round" marker-end="url(#m305ea5)"/>
+<rect x="1080" y="951" width="304" height="150" fill="white" stroke="#c2d3ed" stroke-width="2" rx="15"/>
+<text x="1232.0" y="986.0" font-size="25" fill="#305ea5" font-weight="650" text-anchor="middle">人工星级</text>
+<text x="1232.0" y="1019.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">由摄影师直接设置</text>
+<text x="1232.0" y="1049.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">不传回程序评分历史</text>
+<text x="1232.0" y="1079.0" font-size="20" fill="#506367" font-weight="500" text-anchor="middle">不用于偏好学习</text>
+<path d="M1232 1101 V1305" fill="none" stroke="#305ea5" stroke-width="3" stroke-linejoin="round" marker-end="url(#m305ea5)"/>
+<text x="1250" y="1208" font-size="20" fill="#305ea5" font-weight="600" text-anchor="start">手工写入</text>
+<g transform="translate(0 160)">
+<rect x="48" y="1650" width="1344" height="135" fill="#152e32" stroke="none" stroke-width="2" rx="15"/>
+<text x="80" y="1692" font-size="23" fill="#99e8cd" font-weight="650" text-anchor="start">评分记录</text>
+<text x="80" y="1730" font-size="20" fill="white" font-weight="500" text-anchor="start">仅保存程序分、来源与理由。</text>
+<text x="80" y="1760" font-size="20" fill="white" font-weight="500" text-anchor="start">人工改星不改变程序原始评分。</text>
+<text x="530" y="1692" font-size="23" fill="#99e8cd" font-weight="650" text-anchor="start">复核决定</text>
+<text x="530" y="1730" font-size="20" fill="white" font-weight="500" text-anchor="start">保留、采用和转手工仅在本次有效。</text>
+<text x="530" y="1760" font-size="20" fill="white" font-weight="500" text-anchor="start">中途退出后需重新复核。</text>
+<text x="990" y="1692" font-size="23" fill="#99e8cd" font-weight="650" text-anchor="start">写入保护</text>
+<text x="990" y="1730" font-size="20" fill="white" font-weight="500" text-anchor="start">状态变化时暂停，不自动跳过。</text>
+<text x="990" y="1760" font-size="20" fill="white" font-weight="500" text-anchor="start">不覆盖已有标记，不保存人工星级。</text>
+</g></g></svg>

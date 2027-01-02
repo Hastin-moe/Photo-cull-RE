@@ -6,7 +6,7 @@
 
 同一次连拍中，最清晰的一帧可能恰好闭眼。RE 把技术分、连拍代表和摄影师的决定分开记录，让你能放大核对眼睛、比较表情、保留人工改星，再把确认过的结果带入 Capture One。
 
-[试用指南](docs/TESTING.md) · [技术路线](docs/ROADMAP.md) · [修正记录](CHANGELOG.md) · [版本与附件](https://github.com/Hastin-moe/PhotoCullRE/releases)
+[C4 人工复评与推送流程图](docs/C4.md) · [试用指南](docs/TESTING.md) · [技术路线](docs/ROADMAP.md) · [修正记录](CHANGELOG.md) · [版本与附件](https://github.com/Hastin-moe/PhotoCullRE/releases)
 
 ## 当前可验证的流程
 

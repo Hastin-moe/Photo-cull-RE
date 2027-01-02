@@ -1,5 +1,9 @@
 # PhotoCullRE 版本与修正记录
 
+## 2027-01-02 · 工作流设计
+
+新增 [C4 v2.2 设计稿与流程图](docs/C4.md)，更新复评与写入验收目标。Windows 压缩包和解压目录的体积上限分别调整为 800 MB。
+
 [首页](README.md) · [试用指南](docs/TESTING.md) · [技术路线](docs/ROADMAP.md)
 
 ## Pre-A · BC.12 Pilot 01
